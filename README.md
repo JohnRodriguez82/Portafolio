@@ -30,4 +30,4 @@ Incluye configuración base en `.devcontainer/devcontainer.json` para trabajar e
 
 ## Perfil y contacto
 * **Enfoque:** Analítica de datos de punta a punta, levantamiento de requerimientos, diseño funcional, QA/UAT, SIG y automatización en Python.
-* **Enlaces:** Agrega aquí tu perfil de LinkedIn, Git y hoja de vida actualizada.
+* **Enlaces:** www.linkedin.com/in/john-rodriguez-ingsig.
