@@ -29,7 +29,7 @@ Prototipo funcional en HTML, CSS (Tailwind CSS) y JavaScript puro diseñado para
 
 ## Documentación funcional
 * [Especificaciones funcionales](docs/especificaciones_funcionales.md)
-* [Historias de usuario](docs/historias-de-usuario-sistema-de-gestión-de-predios-rurales.md)
+* [Historias de usuario](docs/historias_de_usuario.md)
 
 ## Tecnologías utilizadas
 
