@@ -27,6 +27,10 @@ Prototipo funcional en HTML, CSS (Tailwind CSS) y JavaScript puro diseñado para
      `Prealistamiento` → `Términos de referencia` → `Convocatoria y listado elegibles` → `Salidas graficas e ITJ definitivo` → `Comité y adjudicación` → `Archivo`.
    * Vista de gestión con pestañas modulares por componente (**Insumos Base**, **Social**, **Técnico**, **Agronómico**, **Jurídico** y **Diseño de Parcelación**).
 
+## Documentación funcional
+* [Especificaciones funcionales](docs/especificaciones_funcionales.md)
+* [Historias de usuario](docs/historias-de-usuario-sistema-de-gestión-de-predios-rurales.md)
+
 ## Tecnologías utilizadas
 
 * **HTML5**
